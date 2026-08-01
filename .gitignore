@@ -1,0 +1,11 @@
+# Local and generated files
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep large demo recordings out of normal Git history.
+# Host the final video externally or attach it to a GitHub Release.
+*.mp4
+*.mov
+*.avi
+*.mkv
