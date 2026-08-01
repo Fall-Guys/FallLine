@@ -17,6 +17,10 @@ See the complete FallLine prototype presented at UTA Innovation Day, including t
 
 **[Watch or download the project demo](https://github.com/Fall-Guys/FallLine/releases/download/innovation-day-2026/FallLine-Innovation-Day-2026-Demo.mp4)** · [View release details](https://github.com/Fall-Guys/FallLine/releases/tag/innovation-day-2026)
 
+
+https://github.com/user-attachments/assets/b64f4cd3-c9db-4fb9-8ceb-a7bebeda8402
+
+
 ## System at a glance
 
 ```mermaid
