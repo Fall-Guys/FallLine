@@ -11,6 +11,12 @@ FallLine is an end-to-end IoT prototype that detects fall events with a wearable
 
 The system was developed as a collaborative senior design project at The University of Texas at Arlington. It connects embedded hardware, Bluetooth Low Energy, a cross-platform mobile gateway, AWS cloud services, and a caregiver-facing web portal into one working prototype.
 
+## Innovation Day 2026 demo
+
+See the complete FallLine prototype presented at UTA Innovation Day, including the wearable hardware, fall-detection workflow, mobile gateway, cloud integration, and caregiver portal.
+
+**[Watch or download the project demo](https://github.com/Fall-Guys/FallLine/releases/download/innovation-day-2026/FallLine-Innovation-Day-2026-Demo.mp4)** · [View release details](https://github.com/Fall-Guys/FallLine/releases/tag/innovation-day-2026)
+
 ## System at a glance
 
 ```mermaid
